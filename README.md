@@ -75,9 +75,13 @@ the checkable claims, the derivations and the falsification criteria are in the 
 the repository that holds it.
 
 No text in this repository has been edited. The PDFs are as delivered, the Word manuscript is as
-delivered, and the only files added are the READMEs.
+delivered, and the only files added are the READMEs and the licence.
 
 ## Rights
 
-Copyright Chandan Rai, all rights reserved. The texts are here to be read. They are not released for
-reuse or redistribution under an open licence.
+Copyright © 2026 Chandan Rai. The texts and figures in this repository are released under the MIT
+licence; see [LICENSE](LICENSE). You may read, quote, adapt and redistribute them, including
+commercially, provided the copyright notice and this permission notice travel with every copy.
+
+For academic use, please cite the works themselves rather than this repository. Citation details for
+the companion paper are in its `CITATION.cff`.
