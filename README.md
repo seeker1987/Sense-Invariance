@@ -60,9 +60,9 @@ chapters carrying it into the Standard Model.
 Sense 2 is the constructive sequel. It takes the account of appearing as its starting point and
 derives forward from it, and it ends by handing its formal content to the physics paper appended at
 its close. That paper is what the companion repository,
-[Phenomenological-Quantum-Gravity-Foundations-Formalisation-and-Mathematical-Reconstruction](https://github.com/seeker1987/Phenomenological-Quantum-Gravity-Foundations-Formalisation-and-Mathematical-Reconstruction),
+[Phenomenological-Quantum-Gravity-Foundations-Formalisation-and-Mathematical-Reconstruction](https://github.com/seeker1987/physics-from-within),
 formalises in Lean 4 and tests against cosmological data. The paper states its own debts plainly: it
-is grounded in the phenomenology of finite disclosure, and it lists the seven hypotheses its
+is grounded in the phenomenology of finite disclosure, and it lists the nine hypotheses its
 derivation assumes rather than derives.
 
 The invariance chapter sits between items 2 and 4 in this order. What it argues is not recorded here,
